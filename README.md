@@ -9,7 +9,7 @@
   <a href="https://x.com/q0vrkL" target="_blank">
     <img src="https://img.shields.io/badge/X_(TWITTER)-C70039?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
   </a>
-  <a href="https://instagram.com/collies.rei" target="_blank">
+  <a href="https://www.instagram.com/collies.rei" target="_blank">
     <img src="https://img.shields.io/badge/INSTAGRAM-FF004D?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://discord.com/users/qwqnyankuro" target="_blank">
