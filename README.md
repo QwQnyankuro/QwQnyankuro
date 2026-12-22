@@ -1,5 +1,3 @@
-https://github.com/user-attachments/assets/f3ce7fc0-48ba-4796-ad18-21f5e766df45
-
 <div align="center">
   <img width="1920" height="391" alt="HVLRlkwW0AAF33y" src="https://github.com/user-attachments/assets/7e13676e-4626-4649-91ac-956c427fb7f7" />
 </div>
