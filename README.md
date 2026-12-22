@@ -1,5 +1,3 @@
-
-
 https://github.com/user-attachments/assets/f3ce7fc0-48ba-4796-ad18-21f5e766df45
 
 <div align="center">
@@ -25,9 +23,6 @@ https://github.com/user-attachments/assets/f3ce7fc0-48ba-4796-ad18-21f5e766df45
 </p>
 
 <div align="center">
-
-  <video width="800" controls>
-    <source src="Seven_-_prestige_unbound_x_firestarter_ahri_kda_ATD0ke.mp4" type="video/mp4">
-  </video>
-
+  <img width="1920" height="391" alt="GIF"
+    src="https://github.com/user-attachments/assets/6c18490b-31bf-4f7f-83f0-58318633838a" />
 </div>
