@@ -21,6 +21,6 @@
 </p>
 
 <div align="center">
-  <img width="1920" height="391" alt="GIF"
+  <img width="1920" height="400" alt="GIF"
     src="https://github.com/user-attachments/assets/6c18490b-31bf-4f7f-83f0-58318633838a" />
 </div>
